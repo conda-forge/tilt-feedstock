@@ -1,4 +1,4 @@
-{% set version = "0.37.9" %}
+{% set version = "0.38.0" %}
 
 package:
   name: tilt
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/tilt-dev/tilt/archive/v{{ version }}.tar.gz
-  sha256: 29878ac3f5011f6e975b69542e37e0c88e76cc6461d9f8e2fdb618e3bac91138
+  sha256: b400e6f716b135b161193d7ed9e7fcea5a23bc1cb2abe25c0297c76506eb768d
 
 build:
   number: 0
